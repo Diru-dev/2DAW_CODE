@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pruebas - Carlos Sánchez Damas</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main>
+        <form method="post">
+            <label>Nombre:</label>
+            <input type="text" name="nombre" required> <br>
+
+            <label>Correo electrónico:</label>
+            <input type="email" name="email" required> <br>
+
+            <label>Número de asistentes:</label>
+            <input type="number" name="asistentes" min="1" max="5"> <br>
+
+            <label>Observaciones:</label>
+            <textarea name="observaciones"></textarea> <br>
+
+            <label>
+                <input type="checkbox" name="aceptar" required> Aceptar las condiciones
+            </label> <br>
+            <button type="submit">Inscribirme</button>
+        </form>
+    </main>
+</body>
+</html>
