@@ -1,4 +1,4 @@
-# 📚 2DAW_CODE
+# 2DAW_CODE
  
 Repositorio personal con el código, los apuntes y los recursos de mi grado de **Desarrollo de Aplicaciones Web (2º DAW)**.
  
@@ -12,13 +12,13 @@ Lo uso para mantener sincronizados mis archivos entre el ordenador de sobremesa 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
  
 ---
-## ▶️ Cómo usarlo
+## Cómo usarlo
  
 ```bash
 git clone https://github.com/Diru-sys/2DAW_CODE.git
 cd 2DAW_CODE/2DAW
 ```
 
-## 👤 Autor
+## Autor
  
-**Carlos Sánchez Damas** · [GitHub](https://github.com/Diru-sys) · [LinkedIn](https://www.linkedin.com/in/carlos-s%C3%A1nchez-damas-47b29a38b/)
+**Carlos Sánchez Damas** · [GitHub](https://github.com/Diru-dev) · [LinkedIn](https://www.linkedin.com/in/carlos-s%C3%A1nchez-damas-47b29a38b/)
