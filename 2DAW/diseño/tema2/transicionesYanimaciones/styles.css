@@ -1,3 +1,26 @@
+@keyframes encendido {
+    0%   { filter: grayscale(0%)   blur(0px); }
+    10%  { filter: grayscale(20%)  blur(2px); }
+    15%  { filter: grayscale(30%)  blur(4px); }
+    20%  { filter: grayscale(40%)  blur(6px); }
+    30%  { filter: grayscale(60%)  blur(9px); }
+    35%  { filter: grayscale(70%)  blur(10px); }
+    40%  { filter: grayscale(80%)  blur(12px); }
+    50%  { filter: grayscale(100%) blur(14px); }   /* máximo de ambos */
+    60%  { filter: grayscale(80%)  blur(12px); }
+    65%  { filter: grayscale(70%)  blur(10px); }
+    70%  { filter: grayscale(60%)  blur(9px); }
+    80%  { filter: grayscale(40%)  blur(6px); }
+    85%  { filter: grayscale(30%)  blur(4px); }
+    90%  { filter: grayscale(20%)  blur(2px); }
+    100% { filter: grayscale(0%)   blur(0px); }
+}
+
+.titulo {
+    display: flex;
+    justify-content: center;
+}
+
 .tarjeta {
     height: 500px;
 }
@@ -8,4 +31,33 @@
     object-fit: cover;
     filter: grayscale(100%);
     transition: all 0.4s ease;
+}
+
+.tarjeta:hover .tarjeta-img {
+    transform: scale(120%);
+    filter: grayscale(0%);
+    animation: encendido 0.7s;
+}
+
+/* Estado por defecto */
+.tarjeta-texto {
+    transform: translateY(1.5rem);
+    transition: all 0.4s ease;
+    background: linear-gradient(to top, rgba(0,0,0,1), transparent);
+    width: 100%;
+    padding: 4rem 1rem 1rem;
+}
+
+.subtitulo {
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+/* Hover */
+.tarjeta:hover .tarjeta-texto {
+    transform: translateY(0);
+}
+
+.tarjeta:hover .subtitulo {
+    opacity: 100%;
 }
