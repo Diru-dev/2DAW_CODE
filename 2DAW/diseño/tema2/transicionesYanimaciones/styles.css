@@ -1,19 +1,24 @@
-@keyframes encendido {
-    0%   { filter: grayscale(0%)   blur(0px); }
-    10%  { filter: grayscale(20%)  blur(2px); }
-    15%  { filter: grayscale(30%)  blur(4px); }
-    20%  { filter: grayscale(40%)  blur(6px); }
-    30%  { filter: grayscale(60%)  blur(9px); }
-    35%  { filter: grayscale(70%)  blur(10px); }
-    40%  { filter: grayscale(80%)  blur(12px); }
-    50%  { filter: grayscale(100%) blur(14px); }   /* máximo de ambos */
-    60%  { filter: grayscale(80%)  blur(12px); }
-    65%  { filter: grayscale(70%)  blur(10px); }
-    70%  { filter: grayscale(60%)  blur(9px); }
-    80%  { filter: grayscale(40%)  blur(6px); }
-    85%  { filter: grayscale(30%)  blur(4px); }
-    90%  { filter: grayscale(20%)  blur(2px); }
-    100% { filter: grayscale(0%)   blur(0px); }
+.grid-djs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1.5rem;
+    transition: grid-template-columns 0.85s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.grid-djs:has(.tarjeta:nth-child(1):hover) {
+    grid-template-columns: 1.7fr 1fr 1fr 1fr;
+}
+
+.grid-djs:has(.tarjeta:nth-child(2):hover) {
+    grid-template-columns: 1fr 1.7fr 1fr 1fr;
+}
+
+.grid-djs:has(.tarjeta:nth-child(3):hover) {
+    grid-template-columns: 1fr 1fr 1.7fr 1fr;
+}
+
+.grid-djs:has(.tarjeta:nth-child(4):hover) {
+    grid-template-columns: 1fr 1fr 1fr 1.7fr;
 }
 
 .titulo {
@@ -23,41 +28,64 @@
 
 .tarjeta {
     height: 500px;
+    border-radius: 8px;
+    cursor: pointer;
 }
 
 .tarjeta-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: grayscale(100%);
-    transition: all 0.4s ease;
+    filter: grayscale(100%) blur(0px);
+    transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), 
+    filter 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .tarjeta:hover .tarjeta-img {
-    transform: scale(120%);
-    filter: grayscale(0%);
-    animation: encendido 0.7s;
+    transform: scale(1.04);
+    filter: grayscale(0%) blur(0px);
 }
 
-/* Estado por defecto */
 .tarjeta-texto {
-    transform: translateY(1.5rem);
-    transition: all 0.4s ease;
-    background: linear-gradient(to top, rgba(0,0,0,1), transparent);
+    text-align: center;
+    transform: translateY(1.8rem);
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 25%, transparent);
     width: 100%;
-    padding: 4rem 1rem 1rem;
+    padding: 3.5rem 1.5rem 1rem;
+}
+
+.tarjeta-texto h5 {
+    margin-bottom: 0.25rem;
+    letter-spacing: 1px;
 }
 
 .subtitulo {
     opacity: 0;
-    transition: all 0.4s ease;
+    transition: opacity 0.4s ease;
+    color: #cccccc;
+    line-height: 1.2;
 }
 
-/* Hover */
 .tarjeta:hover .tarjeta-texto {
     transform: translateY(0);
 }
 
 .tarjeta:hover .subtitulo {
-    opacity: 100%;
+    opacity: 1;
+}
+
+
+@media (max-width: 992px) {
+    .grid-djs,
+    .grid-djs:has(.tarjeta:hover) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-djs,
+    .grid-djs:has(.tarjeta:hover) {
+        grid-template-columns: 1fr;
+    }
 }
