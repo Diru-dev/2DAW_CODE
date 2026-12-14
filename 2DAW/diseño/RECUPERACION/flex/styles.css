@@ -1,0 +1,31 @@
+:root {
+    --cabeceraFondo: #1F3D2B;
+    --planesFondo: #D9643A;
+    --blanco: #FFFFFF;
+    --negro: #000000;
+}
+
+header {
+    background-color: var(--cabeceraFondo);
+    padding: 20px 16px 14px
+}
+
+.logo {
+    font-size: 32px;
+    color: var(--blanco);
+    font-style: normal;
+}
+
+nav {
+    gap: 12px;
+}
+
+nav a {
+    color: var(--blanco);
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.planes {
+    background-color: var(--planesFondo);
+}
