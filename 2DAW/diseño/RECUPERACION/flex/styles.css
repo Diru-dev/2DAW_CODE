@@ -7,23 +7,31 @@
 
 header {
     background-color: var(--cabeceraFondo);
-    padding: 20px 16px 14px
+    padding: 20px 16px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
     font-size: 32px;
     color: var(--blanco);
     font-style: normal;
+    margin: 0;
+    font-family: 'Elms Sans', 'Arial', sans-serif;
 }
 
 nav {
     gap: 12px;
+    display: flex;
+    align-items: center;
 }
 
 nav a {
     color: var(--blanco);
     padding: 6px 12px;
     border-radius: 4px;
+    text-decoration: none;
 }
 
 .planes {
