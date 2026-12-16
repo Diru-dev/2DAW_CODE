@@ -21,6 +21,14 @@ header {
     font-family: 'Elms Sans', 'Arial', sans-serif;
 }
 
+.punto {
+    font-size: 32px;
+    color: var(--planesFondo);
+    font-style: normal;
+    margin: 0;
+    font-family: 'Elms Sans', 'Arial', sans-serif;
+}
+
 nav {
     gap: 12px;
     display: flex;
@@ -34,6 +42,59 @@ nav a {
     text-decoration: none;
 }
 
+nav a:hover {
+    background-color: var(--planesFondo);
+}
+
 .planes {
+    background-color: var(--planesFondo);
+}
+
+.planes:hover {
+    background-color: var(--blanco);
+    color: var(--negro)
+}
+
+main {
+    height: 500px;
+    background-color: var(--planesFondo);
+}
+
+footer {
+    background-color: var(--cabeceraFondo);
+    padding: 20px 16px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.autor {
+    color: var(--planesFondo)
+}
+
+.footer-contenido {
+    font-size: 16px;
+    color: var(--blanco);
+    font-style: normal;
+    margin: 0;
+    font-family: 'Elms Sans', 'Arial', sans-serif;
+}
+
+footer ul {
+    list-style: none;
+    gap: 6px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+footer li a{
+    color: var(--blanco);
+    padding: 6px 12px;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+footer li a:hover {
     background-color: var(--planesFondo);
 }
